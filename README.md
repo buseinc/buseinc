@@ -1,4 +1,4 @@
-# Zehra Buse İnç
+# Buse İnç
 
 **MSc Researcher | Multi-UAV Systems | Multi-Agent Reinforcement Learning**
 
